@@ -32,3 +32,6 @@ sh build.sh
 ```
 
 `ANDROID_HOME`（未設定時は `~/Android/Sdk`）と JDK が必要です。署名はデバッグキー（`debug.keystore`、無ければ生成）を使います。
+
+---
+<sub>Published with the help of Muse — このリポジトリの整備と公開作業には Muse を利用しました。</sub>
