@@ -13,7 +13,7 @@ mkdir -p build/classes build/dex
 aapt2 compile --dir res -o build/res.zip
 aapt2 link -I "$PLATFORM" --manifest AndroidManifest.xml \
     --min-sdk-version 31 --target-sdk-version 35 \
-    --version-code 1 --version-name 1.0 \
+    --version-code 2 --version-name 1.0.1 \
     -o build/unsigned.apk build/res.zip
 
 javac -classpath "$PLATFORM" -d build/classes \
